@@ -14,16 +14,17 @@ for
 Hospital Management system
 
                                Prepared by
- Md. Muammer Faisal (ID-1410384042)
- Hasanul Banna (ID-1612536042)
- Shakil Ahmed (ID-1721087042)
-Mohammad Arshadul Alam Rakib (ID-1731487042)
+                      Md. Muammer Faisal (ID-1410384042);
+                      Hasanul Banna (ID-1612536042);
+                      Shakil Ahmed (ID-1721087042);
+                 Mohammad Arshadul Alam Rakib (ID-1731487042);
 
-Submitted 
-    To
-                                                                  Md. Musfique Anwar
+                           Submitted 
+                               To
+                        Md. Musfique Anwar
 
-North-South University, Bangladesh Software Engineering
+            North-South University, Bangladesh
+                    Software Engineering
 
 
                      Dhaka, 27 July 2020
@@ -36,18 +37,31 @@ North-South University, Bangladesh Software Engineering
 Contents
 
 1	Introduction	2
+
 1.1	Purpose	2
-1.2	Intended Audience	2
+
+1.2	Intended Audience 2
+
 1.3	Intended Use	3
+
 1.4	Product Scope	3
+
 2	Overall Description	4
+
 2.1	User Classes and Characteristics	4
+
 2.2	User Needs	5
+
 2.3	Operating Environment	6
+
 2.4	Constraints	6
+
 2.5	Assumptions	6
+
 3	Requirements	7
+
 3.1	Functional Requirement	7
+
 3.2	Non Functional Requirements	8
  
 
