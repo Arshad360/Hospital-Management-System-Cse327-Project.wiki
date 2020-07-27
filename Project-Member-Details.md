@@ -1,1 +1,1 @@
-Welcome to the Hospital-Management-System-Cse327-Projectr wiki!
+1. Mohammad Arshadul Alam Rakib (Id: 1731487042)
