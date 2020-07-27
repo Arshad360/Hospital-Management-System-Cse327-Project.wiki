@@ -38,31 +38,31 @@ Contents
 
 1	Introduction	2
 
-1.1	Purpose	2
+  1.1	Purpose	  2
 
-1.2	Intended Audience 2
+  1.2	Intended Audience   2
 
-1.3	Intended Use	3
+  1.3	Intended Use	3
 
-1.4	Product Scope	3
+  1.4	Product Scope	3
 
 2	Overall Description	4
 
-2.1	User Classes and Characteristics	4
+  2.1	User Classes and Characteristics	4
 
-2.2	User Needs	5
+  2.2	User Needs	5
 
-2.3	Operating Environment	6
+  2.3	Operating Environment	6
 
-2.4	Constraints	6
+  2.4	Constraints	6
 
-2.5	Assumptions	6
+  2.5	Assumptions	6
 
 3	Requirements	7
 
-3.1	Functional Requirement	7
+  3.1	Functional Requirement	7
 
-3.2	Non Functional Requirements	8
+  3.2	Non Functional Requirements	8
  
 
 Chapter 1
