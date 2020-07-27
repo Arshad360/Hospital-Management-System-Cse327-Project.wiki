@@ -14,7 +14,8 @@ for
 Hospital Management system
 
                                Prepared by
-Md. Muammer Faisal (ID-1410384042) Hasanul Banna (ID-1612536042)
+ Md. Muammer Faisal (ID-1410384042)
+ Hasanul Banna (ID-1612536042)
  Shakil Ahmed (ID-1721087042)
 Mohammad Arshadul Alam Rakib (ID-1731487042)
 
