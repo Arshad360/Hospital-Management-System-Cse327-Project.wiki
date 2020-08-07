@@ -1,3 +1,4 @@
+[Download SRS](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Software_Requirements_Specification(SRS).pdf)
 # Welcome to the Hospital-Management-System-Cse327-Project Wiki!
 ## Hospital Management System
   Submitted To **Dr. Md. Musfique Anwar**
