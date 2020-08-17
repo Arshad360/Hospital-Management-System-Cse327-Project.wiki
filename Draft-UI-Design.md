@@ -1,0 +1,1 @@
+[Click here to download draft UI design](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/UI%20Draft.doc)
