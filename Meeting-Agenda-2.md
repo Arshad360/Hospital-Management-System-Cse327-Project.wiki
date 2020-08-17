@@ -1,8 +1,11 @@
-## Meeting Agenda
+## [Click to download Meeting Agenda 2](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Agenda_%20_2.docx)
+
+
+# Meeting Agenda
 
 Date/Location: 13-August-2020 at 11:30 at Google Meet.
 
-## Information Updates/Reminders
+Information Updates/Reminders
 =============================
 
 *The next 1.5-2 weeks, we are going to work on the Use case diagram, use case details, UML diagram, Database & UI draft design.
@@ -11,7 +14,7 @@ Date/Location: 13-August-2020 at 11:30 at Google Meet.
 
 *Everyone should be able to use GitHub, GitHub wiki’s, Trello, Slack.
 
-## Decisions Needed
+Decisions Needed
 ================
 
 *Decision about the tools that the team will use to design user interface.
@@ -25,8 +28,7 @@ Date/Location: 13-August-2020 at 11:30 at Google Meet.
 *Decision about work distribution.
 
 
-## General Items
-
+General Items
 =============
 
 *Allocate team members to draw use case diagram. The team members also need to mention each use case in detail separately.
