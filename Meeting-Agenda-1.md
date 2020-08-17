@@ -1,3 +1,5 @@
+[Click to download Meeting Agenda 1](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Agenda_1.docx)
+
 Date/Location: 03-August-2020, at Google Meet Video conference.
 
 Attendees: Hasanul Banna(HB), Shakil Ahmed (SA), Md. ArshadulAlam Rakib (AA), Md. Moammer Arnob(MA)
