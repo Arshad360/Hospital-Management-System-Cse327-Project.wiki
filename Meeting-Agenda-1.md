@@ -7,8 +7,11 @@ End Time:  10:12 p.m.
 
 Decisions=========
 Team decided to use Python Programming Language.
+
 Team   decided   to   use  Django  primarily   &   Flask   assecondary choice for framework. 
+
 The next 1 weeks, team will work on finding a suitablecoding standards and Documentation tools.
+
 We have distributed our work among team members.
 
 Actions=======
