@@ -38,13 +38,13 @@ Actions
 
 
 
-                                                Action        Allocated team member(s)        Deadline
+                                              Action        Allocated team member(s)        Deadline
 
-                                                Action-1               SA, AA                  08/08/2020
-                                                Action-2               HB, MA                  10/08/2020
-                                                Action-3                 MA                        NA
-                                                Action-4                 HB                        NA
-                                                Action-5               AA, SA                      NA
+                                              Action-1               SA, AA                  08/08/2020
+                                              Action-2               HB, MA                  10/08/2020
+                                              Action-3                 MA                        NA
+                                              Action-4                 HB                        NA
+                                              Action-5               AA, SA                      NA
 
 
 
