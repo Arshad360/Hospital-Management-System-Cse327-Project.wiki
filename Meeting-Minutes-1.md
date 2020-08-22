@@ -1,4 +1,4 @@
-[Click to download Meeting Minutes 1](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Agenda_1.docx)
+[Click to download Meeting Minutes 1](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/Meeting_Minutes_1.docx)
 
 Date/Location: 03-August-2020, at Google Meet Video conference.
 
