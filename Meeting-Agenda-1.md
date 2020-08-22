@@ -1,4 +1,4 @@
-Click Here To Download(https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Agenda_1.docx)
+[Download Meeting Agenda 1](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/Meeting_Agenda_1%20(2).pdf)
 
 Meeting Agenda
 
