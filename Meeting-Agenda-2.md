@@ -1,4 +1,4 @@
-## [Click to download Meeting Agenda 2](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Agenda_%20_2.docx)
+## [download Meeting Agenda 2]https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/Meeting_Agenda_%20_2.pdf
 
 
 # Meeting Agenda
