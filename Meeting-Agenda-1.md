@@ -1,3 +1,5 @@
+Click Here To Download(https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Agenda_1.docx)
+
 Meeting Agenda
 
 Date/Location: 30-July-2020 at 10:00 pm at Google Meet video Conferencing.
