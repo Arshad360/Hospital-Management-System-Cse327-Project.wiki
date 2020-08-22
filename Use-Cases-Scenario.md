@@ -1,4 +1,4 @@
-Click to Download Use Case Scenario(
+Click to Download Use Case Scenario(https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Use%20Cases%20Scenario.pdf)
 
 Use Cases:
 
