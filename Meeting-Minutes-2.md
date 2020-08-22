@@ -1,4 +1,4 @@
-[Click to download Meeting Minutes 2](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Minutes_2%20.docx)
+[Download Meeting Minutes 2](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/Meeting_Minutes_2%20.pdf)
 
 
 
