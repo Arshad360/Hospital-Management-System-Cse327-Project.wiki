@@ -1,4 +1,4 @@
-Click Here to download(https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Documentation%20Tool.pdf)
+[Click Here to download](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Documentation%20Tool.pdf)
 
 Sphinx is a tool that makes it easy to create intelligent and beautiful documentation, written by Georg Brandl and licensed under the BSD license. It was originally created for the Python documentation, and it has excellent facilities for the documentation of software projects in a range of languages.
 
