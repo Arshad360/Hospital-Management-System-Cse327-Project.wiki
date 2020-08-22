@@ -1,0 +1,3 @@
+### We have selected PEP8 as the coding standard for our codes. 
+
+This is a convenient one as we saw many benefits of it. PEP 8 generally helps to make code more consistent when working on projects with other developers. There is a command-line program, pycodestyle (previously known as pep8), that can check our code for conformance. Another reason to stick to PEP8 is to make collaboration on the project easier. One obvious benefit is that it will enforce the same standards for all the developers. But there’s more: if some of the team members stick to pep8, they have their editors configured for an automatic compliance check. So every time they open your code, they’ll see warnings everywhere, which is really annoying.
