@@ -1,1 +1,1 @@
-[Download Use Case Diagram](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/HMS_USE_CASE_Diagram(FINAL).pdf)
+[Download Use Case Diagram](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/HMS_USE_CASE_Diagram(FINAL).jpg)
