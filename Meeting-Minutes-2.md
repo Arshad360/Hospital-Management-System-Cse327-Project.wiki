@@ -1,11 +1,8 @@
-[Download Meeting Minutes 2](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/blob/master/Meeting_Minutes_2%20.pdf)
-
-
-
+[Click to download Meeting Minutes 2](https://github.com/Arshad360/Hospital-Management-System-Cse327-Project/raw/master/Meeting_Minutes_2%20.pdf)
 
 Date/Location: 15-August-2020, at Google meet.
 
-Attendees: Hasanul Banna(HB), Shakil Ahmed (SA), Md. ArshadulAlam Rakib (AA).
+Attendees: Hasanul Banna(HB), Shakil Ahmed (SA), Md. Arshadul Alam Rakib (AA).
 
 Start Time: 11.00 a.m.
 
@@ -40,16 +37,20 @@ Actions
 
 * Action-6: Include individual use cases for each feature.
 
-Action    Allocated team member(s)  deadline 
+                                              Action      Allocated team member(s)    deadline  
 
-Action-1   AA, HB, SA              17/08/2020
+                                              Action-1       AA, HB, SA              17/08/2020
+ 
+                                              Action-2       AA, HB, SA              17/08/2020
 
-Action-2   AA, HB, SA              17/08/2020
+                                              Action-3          SA                   20/08/2020
 
-Action-3      SA                   20/08/2020
+                                              Action-4          AA                   22/08/2020
 
-Action-4      AA                   22/08/2020
+                                              Action-5          HB                   22/08/2020
 
-Action-5      HB                   22/08/2020
+                                              Action-6       AA, HB, SA              17/08/2020 
+***
 
-Action-6   AA, HB, SA              17/08/2020
+
+***
