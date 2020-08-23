@@ -2,7 +2,7 @@
 
 # Meeting Agenda
 
-Date/Location: 13-August-2020 at 11:30 at Google Meet.
+Date/Location: 13-August-2020 at 11:30 on Google Meet.
 
 Information Updates/Reminders
 =============================
