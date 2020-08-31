@@ -17,10 +17,10 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
  
  * The nested block will be properly indented like 1 tab from the method.
  
- * After finishing the statement, there will be two line gap.
+ * After finishing the statement, there will be two line gaps.
 
 ## Commenting and Layout:
 *After declaring a method and finishing the task, we have to clarify what it represents. So, we add there comment section. For a large purpose, we will start it by /* and end */.
 *Sometimes there will be single line explanations, and it will start with //
 ## Exception Handling:
-The try and except block in Python is used to catch and handle exceptions. Sometimes we may find errors in any of the sections. To solve it we have to need a plan for the possible exception and make some mechanism to solve the exception automatically.
+The try and except block in Python are used to catch and handle exceptions. Sometimes we may find errors in any of the sections. To solve it we have to need a plan for the possible exception and make some mechanism to solve the exception automatically.
