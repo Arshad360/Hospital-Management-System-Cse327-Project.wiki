@@ -6,8 +6,7 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
 ## # Naming Conventions: 
 * The Name of the package should be lower case.
 * Constant Name should be all upper case Like PI=3.1416 or Gravity = 9.8, and in the method term, we will start this part with a verb and be lowercase.
-* Method Name should be declared in "camelCase".
-* Classname should be declared in 
+* Method Name should be declared in "camelCase". 
 * There will be public, private, and protected classes and these classes name should be in "PascleCase".
 ·        
 ## # File and folder Naming :
