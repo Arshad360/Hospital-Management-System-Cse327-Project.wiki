@@ -34,7 +34,9 @@ Exceptions:
 
       1. When the required information is not found in the database.
 
-      2. When the actor tries several time to access the system but failed continuously, suddenly the website got shut down.
+      2. When the actor tries several times to access the system but failed continuously, suddenly the website got shut down.
+      
+      3. Technical Error.
 
 2. 
 
@@ -74,7 +76,7 @@ Exception:
 
      2. If the actor account information is not found in the database.
 
-     3. If the actor tries several time to access the system but failed continuously.
+     3. If the actor tries several times to access the system but failed continuously.
 
      4. If the medicine isn’t in the stock but he/she search again and again then it can show an error message.
 
@@ -138,8 +140,7 @@ Exception:
 
 Pre-Condition:
 
-      1. At the very fast one user have to come to our home page and then have to Click the “Corona Virus” window, then he/she will directly enter the 
-          system.
+      1. At the very fast one user have to come to our home page and then have to Click the “Corona Virus” window, then he/she will directly enter the system.
 
       2. Then he/she have to put their details in order to have a corona test.
 
@@ -165,6 +166,10 @@ Exception:
 
 2)	When there are a lot of users trying to access at the same time then the server may be jammed.
 
+3)      Technical Error.
+
+4)      DataBase Connection lost.
+
 
 
 
@@ -182,7 +187,7 @@ Scenario:
 
           diabetes in some steps.
 
-        3. There they will also find some specialized team whom will there for them 
+        3. There they will also find some specialized team who will there for them 
              24/7.
 
         4. There will also have documentation from where one can find all 
@@ -216,7 +221,11 @@ Exception:
 
 1)	When required data not found.
 
-2)	The emergency call may of show busy if several people try to connect at the same time.
+2)      The server suddenly got Down 
+
+3)      DataBase connection lost.
+
+4)	The emergency call may of show busy if several people try to connect at the same time.
 
 
 
@@ -260,5 +269,9 @@ Exception:
 1)	When required data not given to service.
 
 2)	Service may be canceled for if there any bad situation occurs.
+
+3)      Network problem
+
+4)      Database connection lost.
  
 
