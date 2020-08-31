@@ -6,8 +6,9 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
 ## # Naming Conventions: 
 * The Name of the package should be lower case.
 * Constant Name should be all upper case Like PI=3.1416 or Gravity = 9.8, and in the method term, we will start this part with a verb and be lowercase.
-* We will use nouns for declaring the variable.
-* There will be public, private, and protected attributes. 
+* Method Name should be declared in "camelCase".
+* Classname should be declared in 
+* There will be public, private, and protected classes and these classes name should be in "PascleCase".
 ·        
 ## # File and folder Naming :
  *The source file has the extension (.py)
