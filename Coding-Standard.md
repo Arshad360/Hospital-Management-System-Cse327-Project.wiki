@@ -3,12 +3,22 @@
 
 This is a convenient one as we saw many benefits of it. PEP 8 generally helps to make code more consistent when working on projects with other developers. There is a command-line program, pycodestyle (previously known as pep8), that can check our code for conformance. Another reason to stick to PEP8 is to make collaboration on the project easier. One obvious benefit is that it will enforce the same standards for all the developers. But there’s more: if some of the team members stick to pep8, they have their editors configured for an automatic compliance check. So every time they open your code, they’ll see warnings everywhere, which is really annoying.
 
-## # Naming Conventions: 
-* The Name of the package should be lower case.
-* Constant Name should be all upper case Like PI=3.1416 or Gravity = 9.8, and in the method term, we will start this part with a verb and be lowercase.
-* Method Name should be declared in "camelCase". 
-* There will be public, private, and protected classes and these classes name should be in "PascleCase".
-·        
+## #Naming Conventions: 
+
+*Function naming: Use Lowercase word or words. Separate words by underscores which improve readability. As an example: def function(): , def my_function():
+
+*Variable naming: Use a lowercase single letter, word, or words. Separate words with underscores to improve readability. As an example: x , var, my_variable.
+
+*Class naming: Start each word with a capital letter. Do not separate words with underscores. This style is called "PascleCase". Example: Model, MyClass.
+
+*Method naming: Use a lowercase word or words. Separate words with underscores to improve readability. Example: class_method, method.
+
+*Constant naming: Use an uppercase single letter, word, or words. Separate words with underscores to improve readability. Example: CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT.
+
+Module: Use a short, lowercase word or words. Separate words with underscores to improve readability. Example: module.py, my_module.py
+
+Package: Use a short, lowercase word or words. Do not separate words with underscores. Example: package, mypackage.
+ 
 ## # File and folder Naming :
  *The source file has the extension (.py)
  *The Name of the file character should be limited. We decide it will be less than 50 (<50)
@@ -26,7 +36,65 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
 
 *Sometimes there will be single line explanations, and it will start with //
 
-## # Exception Handling:
+### Whitespace:
+
+On whitespaces, just avoid being too extra in using them. Like for example when assigning value to a variable, 1 space is enough before and after the equal sign. Don't use more than 1 space before and after the equal sign.
+
+Example:
+
+z = x + y
+
+Another one is in function call parameters.
+
+Do it like this:
+
+sum(x, y)
+
+Don't do it like this:
+
+sum( x , y )
+
+### Return Statement: 
+Be consistent in return statements. Either all return statements in a function should return an expression, or none of them should. If any return statement returns an expression, any return statements where no value is returned should explicitly state this as return None, and an explicit return statement should be present at the end of the function (if reachable):
+
+** Correct:**
+
+def foo(x):
+
+    if x >= 0:
+
+        return math.sqrt(x)
+
+    else:
+
+        return None
+
+def bar(x):
+
+    if x < 0:
+
+        return None
+
+    return math.sqrt(x)
+
+** Wrong:**
+
+def foo(x):
+   
+ if x >= 0:
+   
+     return math.sqrt(x)
+
+def bar(x):
+
+    if x < 0:
+
+        return
+
+    return math.sqrt(x)
+
+
+### Exception Handling:
 The try and except block in Python are used to catch and handle exceptions. Sometimes we may find errors in any of the sections. To solve it we have to need a plan for the possible exception and make some mechanism to solve the exception automatically.
 
 ## # Naming Styles:
