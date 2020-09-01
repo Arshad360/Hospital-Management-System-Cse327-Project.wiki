@@ -30,12 +30,7 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
 The try and except block in Python are used to catch and handle exceptions. Sometimes we may find errors in any of the sections. To solve it we have to need a plan for the possible exception and make some mechanism to solve the exception automatically.
 
 ## # Naming Styles:
-The table below outlines some of the common naming styles in Python code and when you should use them:
-
-Type	Naming Convention	Examples
-Function	Use a lowercase word or words. Separate words by underscores to improve readability.	function, my_function
-Variable	Use a lowercase single letter, word, or words. Separate words with underscores to improve readability.	x, var, my_variable
-Class	Start each word with a capital letter. Do not separate words with underscores. This style is called camel case.	Model, MyClass
+There are several common naming styles in Python code and when you should use them is like (function: my_function). We should Use a lowercase word or words. Separate words by underscores to improve readability. On the other hand Variable like (x, var, my_variable). we should use a lowercase single letter, word, or words. Separate words with underscores to improve readability. Also Package like (package, my_package) Use a short, lowercase word or words. Do not separate words with underscores.
 
 ## # Indentation:
 
