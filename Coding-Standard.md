@@ -79,6 +79,8 @@ my_list = [1, 2, 3]
 Not recommended:
 my_list = [ 1, 2, 3, ]
 
+And also some other cases too.
+
 ## # When to Ignore PEP 8:
 The short answer to this question is never. However, some guidelines in PEP 8 are inconvenient in the following instances:
 
