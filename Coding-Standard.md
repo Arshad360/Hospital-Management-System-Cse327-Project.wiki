@@ -101,9 +101,6 @@ def bar(x):
 ### Exception Handling:
 The try and except block in Python are used to catch and handle exceptions. Sometimes we may find errors in any of the sections. To solve it we have to need a plan for the possible exception and make some mechanism to solve the exception automatically.
 
-## # Naming Styles:
-There are several common naming styles in Python code and when you should use them is like (function: my_function). We should Use a lowercase word or words. Separate words by underscores to improve readability. On the other hand Variable like (x, var, my_variable). we should use a lowercase single letter, word, or words. Separate words with underscores to improve readability. Also Package like (package, my_package) Use a short, lowercase word or words. Do not separate words with underscores.
-
 ## # Block Comments:
 PEP 8 provides the following rules for writing block comments:
 
