@@ -14,14 +14,77 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
  *The Name of the file character should be limited. We decide it will be less than 50 (<50)
 
  
- ## Formatting and Indentation: 
+## # Formatting and Indentation: 
  
  * The nested block will be properly indented like 1 tab from the method.
  
  * After finishing the statement, there will be two line gaps.
 
-## Commenting and Layout:
+## # Commenting and Layout:
+
 *After declaring a method and finishing the task, we have to clarify what it represents. So, we add there comment section. For a large purpose, we will start it by /* and end */.
+
 *Sometimes there will be single line explanations, and it will start with //
-## Exception Handling:
+
+## # Exception Handling:
 The try and except block in Python are used to catch and handle exceptions. Sometimes we may find errors in any of the sections. To solve it we have to need a plan for the possible exception and make some mechanism to solve the exception automatically.
+
+## # Naming Styles:
+The table below outlines some of the common naming styles in Python code and when you should use them:
+
+Type	Naming Convention	Examples
+Function	Use a lowercase word or words. Separate words by underscores to improve readability.	function, my_function
+Variable	Use a lowercase single letter, word, or words. Separate words with underscores to improve readability.	x, var, my_variable
+Class	Start each word with a capital letter. Do not separate words with underscores. This style is called camel case.	Model, MyClass
+
+## # Indentation:
+
+Indentation, or leading whitespace, is extremely important in Python. The indentation level of lines of code in Python determines how statements are grouped together.
+
+Consider the following example:
+
+x = 3
+if x > 5:
+    print('x is larger than 5')
+The indented print statement lets Python know that it should only be executed if the if statement returns True. 
+
+## # Block Comments:
+PEP 8 provides the following rules for writing block comments:
+
+1) Indent block comments to the same level as the code they describe.
+
+2) Start each line with a # followed by a single space.
+
+3)Separate paragraphs by a line containing a single 
+
+Here is a block comment explaining the function of a for loop. Note that the sentence wraps to a new line to preserve the 79 character line limit:
+
+for i in range(0, 10):
+    # Loop over i ten times and print out the value of i, followed by a
+    # new line character
+    print(i, '\n')
+
+## # When to Avoid Adding White space:
+Too much white space can make code overly sparse and difficult to follow. PEP 8 outlines very clear examples where white space is inappropriate.
+
+The most important place to avoid adding white space is at the end of a line. This is known as trailing white space. It is invisible and can produce errors that are difficult to trace.
+
+The following list outlines some cases where you should avoid adding white space:
+
+Immediately inside parentheses, brackets, or braces:
+
+Recommended:
+my_list = [1, 2, 3]
+
+Not recommended:
+my_list = [ 1, 2, 3, ]
+
+## # When to Ignore PEP 8:
+The short answer to this question is never. However, some guidelines in PEP 8 are inconvenient in the following instances:
+
+1) If complying with PEP 8 would break compatibility with existing software.
+
+2) If code surrounding what you’re working on is inconsistent with PEP 8.
+
+3) If code needs to remain compatible with older versions of Python
+
