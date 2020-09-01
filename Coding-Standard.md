@@ -44,8 +44,11 @@ Indentation, or leading whitespace, is extremely important in Python. The indent
 Consider the following example:
 
 x = 3
+
 if x > 5:
+
     print('x is larger than 5')
+
 The indented print statement lets Python know that it should only be executed if the if statement returns True. 
 
 ## # Block Comments:
