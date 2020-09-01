@@ -30,11 +30,15 @@ Package: Use a short, lowercase word or words. Do not separate words with unders
  
  * After finishing the statement, there will be two line gaps.
 
-## # Commenting and Layout:
+Consider the following example:
 
-*After declaring a method and finishing the task, we have to clarify what it represents. So, we add there comment section. For a large purpose, we will start it by # and for multiple lines, it will be starting and ended with """ .
+x = 3
 
-*Sometimes there will be single line explanations, and it will start with //
+if x > 5:
+
+    print('x is larger than 5')
+
+The indented print statement lets Python know that it should only be executed if the if statement returns True. 
 
 ### Whitespace:
 
@@ -99,20 +103,6 @@ The try and except block in Python are used to catch and handle exceptions. Some
 
 ## # Naming Styles:
 There are several common naming styles in Python code and when you should use them is like (function: my_function). We should Use a lowercase word or words. Separate words by underscores to improve readability. On the other hand Variable like (x, var, my_variable). we should use a lowercase single letter, word, or words. Separate words with underscores to improve readability. Also Package like (package, my_package) Use a short, lowercase word or words. Do not separate words with underscores.
-
-## # Indentation:
-
-Indentation, or leading whitespace, is extremely important in Python. The indentation level of lines of code in Python determines how statements are grouped together.
-
-Consider the following example:
-
-x = 3
-
-if x > 5:
-
-    print('x is larger than 5')
-
-The indented print statement lets Python know that it should only be executed if the if statement returns True. 
 
 ## # Block Comments:
 PEP 8 provides the following rules for writing block comments:
