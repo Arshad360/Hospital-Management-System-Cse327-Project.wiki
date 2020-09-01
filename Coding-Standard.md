@@ -22,7 +22,7 @@ This is a convenient one as we saw many benefits of it. PEP 8 generally helps to
 
 ## # Commenting and Layout:
 
-*After declaring a method and finishing the task, we have to clarify what it represents. So, we add there comment section. For a large purpose, we will start it by /* and end */.
+*After declaring a method and finishing the task, we have to clarify what it represents. So, we add there comment section. For a large purpose, we will start it by # and for multiple lines, it will be starting and ended with """ .
 
 *Sometimes there will be single line explanations, and it will start with //
 
