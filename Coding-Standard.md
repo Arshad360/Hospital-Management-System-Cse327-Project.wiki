@@ -51,11 +51,11 @@ The indented print statement lets Python know that it should only be executed if
 ## # Block Comments:
 PEP 8 provides the following rules for writing block comments:
 
-1) Indent block comments to the same level as the code they describe.
+* Indent block comments to the same level as the code they describe.
 
-2) Start each line with a # followed by a single space.
+* Start each line with a # followed by a single space.
 
-3)Separate paragraphs by a line containing a single 
+* Separate paragraphs by a line containing a single 
 
 Here is a block comment explaining the function of a for loop. Note that the sentence wraps to a new line to preserve the 79 character line limit:
 
@@ -84,9 +84,9 @@ And also some other cases too.
 ## # When to Ignore PEP 8:
 The short answer to this question is never. However, some guidelines in PEP 8 are inconvenient in the following instances:
 
-1) If complying with PEP 8 would break compatibility with existing software.
+*  If complying with PEP 8 would break compatibility with existing software.
 
-2) If code surrounding what you’re working on is inconsistent with PEP 8.
+*  If code surrounding what you’re working on is inconsistent with PEP 8.
 
-3) If code needs to remain compatible with older versions of Python
+*  If code needs to remain compatible with older versions of Python
 
