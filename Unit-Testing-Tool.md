@@ -89,3 +89,15 @@ A method is marked as a fixture by marking with
 
 @pytest.fixture
 A test method can use a fixture by mentioning the fixture as an input parameter.
+
+### Xfail / Skip tests
+
+There will be some situations where we don't want to execute a test, or a test case is not relevant for a particular time. In those situations, we have the option to xfail the test or skip the tests
+
+The xfailed test will be executed, but it will not be counted as part failed or passed tests. There will be no traceback displayed if that test fails. We can xfail tests using
+
+@pytest.mark.xfail.
+
+Skipping a test means that the test will not be executed. We can skip tests using
+
+@pytest.mark.skip.
