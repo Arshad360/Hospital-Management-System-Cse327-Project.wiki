@@ -13,3 +13,23 @@ pip install -U pytest
 $ pytest --version
 
 pytest 6.0.1
+
+### Assertions in PyTest
+
+Assertions are checks that return either True or False status. In pytest, if an assertion fails in a test method, then that method execution is stopped there.
+
+Examples:
+
+assert "hello" == "Hai" is an assertion failure.
+assert 4==4 is a successful assertion
+assert True is a successful assertion
+assert False is an assertion failure.
+
+Consider
+
+assert x == y,"test failed because x=" + str(x) + " y=" + str(y)
+Place this code in test_file1_method1() instead of the assertion
+
+assert x == y,"test failed"
+
+Running the test will give the failure as AssertionError: test failed x=5 y=6
