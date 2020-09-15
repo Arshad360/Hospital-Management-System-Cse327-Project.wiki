@@ -32,4 +32,15 @@ Place this code in test_file1_method1() instead of the assertion
 
 assert x == y,"test failed"
 
-Running the test will give the failure as AssertionError: test failed x=5 y=6
+Running the test will give the failure as Assertion Error: test failed x=5 y=6
+
+### Identifing the test files and methods
+
+ Identifies the file names starting with test_ or ending with _test as the test files. One can explicitly mention other filenames though (explained later). Pytest requires the test method names to start with "test." And all other method names will be ignored.
+
+See some examples of valid and invalid pytest test methods
+
+def test_file1_method1(): - valid
+def testfile1_method1(): - valid
+def file1_method1(): - invalid	
+
