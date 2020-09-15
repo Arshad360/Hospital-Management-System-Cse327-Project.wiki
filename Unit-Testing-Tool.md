@@ -29,7 +29,25 @@ pytest 6.0.1
 
 There is a thing that, we can run multiple tests at a time, and it shows us the multiple times which is "pass". No need to open a different tab for a different pytest.
 
+##SAMPLE CODE FOR PYTEST:
 
+import pytest
+from Car import Car
+
+
+@pytest.fixture
+def my_car():
+    return Car(50)
+
+
+def test_car_accelerate(my_car):
+    my_car.accelerate()
+    assert my_car.speed == 55
+
+
+def test_car_brake(my_car):
+    my_car.brake()
+    assert my_car.speed == 45
 
 ### Assertions in PyTest
 
@@ -54,7 +72,7 @@ assert x == y,"test failed"
 
 Running the test will give the failure as Assertion Error: test failed x=5 y=6
 
-### Identifing the test files and methods
+### Identifying the test files and methods
 
  Identifies the file names starting with test_ or ending with _test as the test files. One can explicitly mention other filenames though (explained later). Pytest requires the test method names to start with "test." And all other method names will be ignored.
 
