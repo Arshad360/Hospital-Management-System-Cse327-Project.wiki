@@ -1,3 +1,5 @@
+Pytest is a testing framework which allows us to write test codes using python. You can write code to test anything like database , API, even UI if you want.
+
 ###  We will use pytest framework for perform unit testing.
 
 pytest is a framework that makes building simple and scalable tests easy. Tests are expressive and readable—no boilerplate code required. Get started in minutes with a small unit test or complex functional test for your application or library.
