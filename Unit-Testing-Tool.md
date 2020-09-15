@@ -21,8 +21,11 @@ Assertions are checks that return either True or False status. In pytest, if an 
 Examples:
 
 assert "hello" == "Hai" is an assertion failure.
+
 assert 4==4 is a successful assertion
-assert True is a successful assertion
+
+assert True is a successful assertion.
+
 assert False is an assertion failure.
 
 Consider
@@ -41,6 +44,20 @@ Running the test will give the failure as Assertion Error: test failed x=5 y=6
 See some examples of valid and invalid pytest test methods
 
 def test_file1_method1(): - valid
+
 def testfile1_method1(): - valid
+
 def file1_method1(): - invalid	
+
+### Run multiple tests from a specific file and multiple files.
+
+Currently, inside the folder study_pytest, we have a file test_sample1.py. To run all the tests from all the files in the folder and subfolders we need to just run the pytest command.
+
+py.test
+
+This will run all the filenames starting with test_ and the filenames ending with _test in that folder and subfolders under that folder.
+
+To run tests only from a specific file, we can use py.test <filename>
+
+py.test test_sample1.py
 
