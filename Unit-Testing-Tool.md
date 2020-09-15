@@ -15,6 +15,35 @@ pip install -U pytest
 $ pytest --version
 
 pytest 6.0.1
+###  We will use pytest framework for perform unit testing.
+
+pytest is a framework that makes building simple and scalable tests easy. Tests are expressive and readable—no boilerplate code required. Get started in minutes with a small unit test or complex functional test for your application or library.
+
+### Installation
+
+1. Run the following command in your command line:
+
+pip install -U pytest
+
+2. Check that you installed the correct version:
+
+$ pytest --version
+
+pytest 6.0.1
+
+3. After the installation we just import the pytest library function in our particular function
+
+4.Then we create a class in it. Its not define at all, we can create multiple classes in it where we can do makes multiple functions in it and can call it as we need it.
+
+5.The name of the function can be same or can be differents.
+
+6. After that we have to just run it by our command. "run pytest"
+
+7. If it got pass then it will show us a "successful" message or if any bug found then it will show a error message where we have to fix the bug to run the code again.
+
+There is a thing that, we can run multiple test at a time, and it show us the multiple times which is "pass". No need to open a different tab for a different pytest.
+
+
 
 ### Assertions in PyTest
 
